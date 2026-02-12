@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de pesquisa de Opinião Culturama!">
+
+    <link rel="icon" href="img/culturama-favi.png">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Pesquisa Culturama</title>
+</head>
+
+<body>
+    <main>
+        <header>
+            <img src="img/logo-culturama.png" alt="logo culturama">
+            <h1>Pesquisa de Opinião</h1>
+        </header>
+        <section>
+            <form action="sucesso.html" method="get">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    <label for="name">Nome</label>
+                    <input type="text" name="userName" id="name" required>
+                    <br>
+                    <label for="age">Idade</label>
+                    <input type="number" name="userAge" id="age" min="12" max="100" required>
+                    <br>
+                    <label for="birth">Data de Nascimento</label>
+                    <input type="date" name="birthDate" id="birth">
+                    <br>
+                    <label for="email">E-mail</label>
+                    <input type="email" name="userEmail" id="email" required>
+                    <br>
+                    <label for="number">Telefone</label>
+                    <input type="tel" name="userPhonenumber" id="number" pattern="[0-9]{11}" placeholder="DDD + Número"
+                        aria-describedby="phoneHelp" required>
+                    <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços ou hífen.</small>
+                    <br>
+                    <label for="image">Upload de Foto</label>
+                    <input type="file" name="userImage" id="image" accept="image/*" aria-describedby="imageHelp"
+                        required>
+                    <small id="imageHelp">Envie uma foto no formato PNG ou JPEG</small>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Perfil</legend>
+
+                    <p>Gênero:</p>
+                    <input type="radio" name="userGender" id="genderf" value="Feminino">
+                    <label for="genderf">Feminino</label>
+
+                    <input type="radio" name="userGender" id="genderm" value="Masculino">
+                    <label for="genderm">Masculino</label>
+                    <br>
+
+                    <label for="maritalStatus">Estado Civil:</label>
+                    <select id="maritalStatus" name="userMaritalStatus">
+                        <option value="">Selecione...</option>
+                        <option value="casado">Casado</option>
+                        <option value="solteiro">Solteiro</option>
+                        <option value="divorciado">divorciado</option>
+                    </select>
+
+                    <label for="state">Estado:</label>
+                    <select name="userState" id="state" required>
+                        <option value="">Selecione...</option>
+                        <option value="acre">Acre</option>
+                        <option value="alagoas">Alagoas</option>
+                        <option value="amapa">Amapá</option>
+                        <option value="amazonas">Amazonas</option>
+                        <option value="bahia">Bahia</option>
+                        <option value="ceara">Ceará</option>
+                        <option value="distritoFederal">Distrito Federal</option>
+                        <option value="espiritoSanto">Espirito Santo</option>
+                        <option value="goias">Goiás</option>
+                        <option value="maranhao">Maranhão</option>
+                        <option value="matoGrossoDoSul">Mato Grosso do Sul</option>
+                        <option value="matoGrosso">Mato Grosso</option>
+                        <option value="minasGerais">Minas Gerais</option>
+                        <option value="para">Pará</option>
+                        <option value="paraiba">Paraíba</option>
+                        <option value="parana">Paraná</option>
+                        <option value="pernambuco">Pernambuco</option>
+                        <option value="piaui">Piauí</option>
+                        <option value="rioDeJaneiro">Rio de Janeiro</option>
+                        <option value="rioGrandeDoNorte">Rio Grande do Norte</option>
+                        <option value="rioGrandeDoSul">Rio Grande do Sul</option>
+                        <option value="rondonia">Rondônia</option>
+                        <option value="roraima">Roraima</option>
+                        <option value="santaCatarina">Santa Catarina</option>
+                        <option value="saoPaulo">São Paulo</option>
+                        <option value="sergipe">Sergipe</option>
+                        <option value="tocantins">Tocantins</option>
+                    </select>
+                    <br>
+
+                    <label for="city">Cidade:</label>
+                    <input type="text" id="city" name="userCity"/>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hábitos</legend>
+                    <p>Redes Sociais:</p>
+                    <input type="checkbox" name="social" id="instagram" value="instagram">
+                    <label for="instagram">Instagram</label>
+                    <br>
+                    <input type="checkbox" name="social" id="facebook" value="facebook">
+                    <label for="facebook">Facebook</label>
+                    <br>
+                    <input type="checkbox" name="social" id="linkedin" value="linkedin">
+                    <label for="linkedin">LinkedIn</label>
+                    <br>
+                    <input type="checkbox" name="social" id="x" value="x">
+                    <label for="x">X</label>
+                    <br>
+                    <label for="musicStyle">Estilo Musical:</label>
+                    <input type="text" list="styleTypes" name="musicStyle" id="musicStyle">
+                    <datalist id="styleTypes">
+                        <option value="Rock">
+                        <option value="Pop">
+                        <option value="Samba">
+                        <option value="Sertanejo">
+                    </datalist>
+                    <br>
+                    <label for="favoriteColor">Cor favorita</label>
+                    <input type="color" name="userfavoriteColor" id="favoriteColor">
+                    <br>
+                </fieldset>
+                <fieldset>
+                    <legend>Opinião</legend>
+                    <p>O que você acha da qualidade do nosso serviço?</p>
+                    <input type="radio" name="userSatisfation" id="otimo">
+                    <label for="otimo">Ótimo</label>
+                    <br>
+                    <input type="radio" name="userSatisfation" id="bom">
+                    <label for="bom">Bom</label>
+                    <br>
+                    <input type="radio" name="userSatisfation" id="regular">
+                    <label for="regular">Regular</label>
+                    <br>
+                    <input type="radio" name="userSatisfation" id="ruim">
+                    <label for="ruim">Ruim</label>
+                    <br>
+                    <label for="textoArea">Escreva sua opinião:</label>
+                    <textarea name="textoArea" id="textoArea" placeholder="Digite aqui..."></textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>Confirmações</legend>
+                    <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
+                    <label for="userLgpdTerm">Eu aceito participar da pesquisa!</label>
+                    <br>
+                    <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
+                    <label for="getResult">Desejo receber o resultado por e-mail</label>
+                </fieldset>
+
+                <button type="submit" aria-label="Enviar dados do formulário">Enviar</button>
+                <button type="reset" aria-label="Limpar dados do formulário">Limpar</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
